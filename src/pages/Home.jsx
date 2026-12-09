@@ -1,11 +1,12 @@
 import { Cta, Process, Work } from '../components.jsx'
 import Stage from '../Stage.jsx'
+import { KinloPhone, Laptop, MarisPhone } from '../Mockups.jsx'
 import { company, focus, services } from '../content.js'
 
-const Photo = ({ className, src, alt, caption, href }) => (
-  <a className={`tile ${className}`} href={href}>
-    <img src={src} alt={alt} />
-    <span>{caption}</span>
+const Tile = ({ id, tone, label, children }) => (
+  <a className={`tile ${tone}`} href={`/work/#${id}`}>
+    {children}
+    <span>{label}</span>
   </a>
 )
 
@@ -13,10 +14,10 @@ export default function Home() {
   return (
     <>
       <div className="collage">
-        <Photo className="t-site" href="/work/#maris" src="/images/maris-bridal.jpg" alt="A bridal shower balloon backdrop by Mari’s Balloon Bar" caption="Mari’s: brand and website" />
+        <Tile id="maris" tone="t-site" label="Mari’s: brand and website"><Laptop /></Tile>
         <Stage />
-        <Photo className="t-photo" href="/work/#maris" src="/images/maris-tropical.jpg" alt="A tropical balloon garland by Mari’s Balloon Bar" caption="Our client’s work: Mari’s" />
-        <Photo className="t-kinlo" href="/work/#kinlo" src="/images/kinlo-logo.png" alt="Kinlo logo" caption="Kinlo: our venture, in development" />
+        <Tile id="maris" tone="t-photo" label="Mari’s on mobile"><MarisPhone /></Tile>
+        <Tile id="kinlo" tone="t-kinlo" label="Kinlo: in development"><KinloPhone /></Tile>
       </div>
 
       <section className="statement wrap">

@@ -1,4 +1,5 @@
 import { company, projects, services, steps } from './content.js'
+import { Mockup } from './Mockups.jsx'
 
 export const nav = [['Work', '/work/'], ['Services', '/services/'], ['About', '/about/'], ['Contact', '/contact/']]
 
@@ -55,9 +56,7 @@ export function Cta() {
 export function CaseStudy({ project, full, heading: H = 'h3' }) {
   return (
     <article className="case" id={project.id}>
-      <div className={project.logo ? 'shot logo' : 'shot'}>
-        <img src={project.image} alt={project.alt} width={project.width} height={project.height} loading="lazy" />
-      </div>
+      <Mockup id={project.id} />
       <div className="case-text">
         <H>{project.name}</H>
         <p className="status">{project.kind}. {project.status}.</p>

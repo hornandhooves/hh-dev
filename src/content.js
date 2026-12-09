@@ -63,8 +63,6 @@ export const projects = [
     summary: 'Brand identity and a React website for a balloon decor and event styling business in Austin, Texas.',
     scope: ['Brand identity', 'React website'],
     detail: 'The site shows the business’s balloon installations, backdrops and rentals, and gives visitors a way to check availability.',
-    image: '/images/maris-balloon-bar.webp', width: 1400, height: 747,
-    alt: 'Mari’s Balloon Bar home page with a pink, lilac and yellow balloon arch',
     link: ['Visit marisballoonbar.com', 'https://marisballoonbar.com/'],
   },
   {
@@ -72,7 +70,6 @@ export const projects = [
     summary: 'A community and events app that helps people find local experiences and meet each other, preparing to launch in Tulum, Mexico.',
     scope: ['Product strategy', 'UX and UI design', 'Mobile and web development'],
     detail: 'We are building Kinlo ourselves, including event creation, ticketing, memberships, check-in and tools for hosts.',
-    image: '/images/kinlo-logo.png', logo: true, alt: 'Kinlo logo',
   },
 ]
 
